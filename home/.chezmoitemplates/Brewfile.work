@@ -1,0 +1,9 @@
+# =============================================================================
+# Work Profile Packages (macOS)
+# =============================================================================
+
+# --- AI ---
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
+
+# Add work-only formulae, casks, VS Code extensions, or npm packages below.

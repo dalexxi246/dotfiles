@@ -1,0 +1,71 @@
+# =============================================================================
+# Personal Profile Packages (macOS)
+# =============================================================================
+
+# --- Taps ---
+tap "gentleman-programming/tap", "https://github.com/Gentleman-Programming/homebrew-tap", trusted: { casks: ["engram"] }
+tap "nikitabobko/tap"
+tap "wunderlandmedia/tap"
+tap "zseven-w/openpencil"
+
+# --- Extra CLI & Multiplexer ---
+# Alternative to top/htop
+brew "glances"
+# Media player based on MPlayer and mplayer2
+brew "mpv"
+# User interface to the TELNET protocol
+brew "telnet"
+# Pluggable terminal workspace, with terminal multiplexer as the base feature
+brew "zellij"
+
+# --- AI & Gentleman Ecosystem ---
+# Interact with Google Gemini AI models from the command-line
+brew "gemini-cli"
+# Persistent memory for AI coding agents. Agent-agnostic, single binary, zero dependencies.
+brew "gentleman-programming/tap/engram", trusted: true
+# Gentle-AI — Ecosystem, Frameworks, Workflows for AI coding agents.
+brew "gentleman-programming/tap/gentle-ai", trusted: true
+# Interactive TUI installer for Gentleman.Dots development environment
+brew "gentleman-programming/tap/gentleman-dots", trusted: true
+# Gentleman Guardian Angel - Provider-agnostic code review using AI (Claude, Gemini, Codex, OpenCode, Ollama)
+brew "gentleman-programming/tap/gga", trusted: true
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+npm "@cablate/mcp-doc-forge"
+
+# --- Containers & Personal Mobile Tools ---
+# Replacement for Docker Desktop
+cask "orbstack"
+# GUI which uses ADB to debloat non-rooted Android devices
+cask "universal-android-debloater"
+
+# --- Window Management & Keyboard Utilities ---
+cask "nikitabobko/tap/aerospace"
+# Window manager that organizes desktop applications into predefined zones
+cask "bentobox"
+# Virtual monitor for screen sharing
+cask "deskpad"
+# Menu bar app that detects keyboard shortcut conflicts
+cask "wunderlandmedia/tap/hotkeyclash", trusted: true
+# Window manager
+cask "loop"
+
+# --- macOS Apps & Utilities ---
+# Open-source cross-platform alternative to AirDrop
+cask "localsend"
+# Utility that automatically downloads firmwares and installers
+cask "mist"
+# Open-source design editor compatible with Figma
+cask "openpencil"
+# Utility to uninstall apps and remove leftover files from old/uninstalled apps
+cask "pearcleaner"
+
+# --- VS Code Extensions (AI & Python) ---
+vscode "charliermarsh.ruff"
+vscode "google.google-antigravity"
+vscode "ms-python.black-formatter"
+vscode "ms-python.debugpy"
+vscode "ms-python.isort"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"

@@ -1,0 +1,13 @@
+{
+  "chat.tools.autoApprove": true,
+  "editor.formatOnSave": true,
+  "files.autoSave": "off",
+  "git.autofetch": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.defaultInterpreterPath": ".venv/bin/python",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "terminal.integrated.fontLigatures.enabled": true,
+  "terminal.integrated.fontSize": 15,
+  "workbench.colorTheme": "Dark+"
+}
