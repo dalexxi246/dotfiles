@@ -1,0 +1,10 @@
+{{- $profile := promptChoiceOnce . "profile" "Select machine profile" (list "personal" "work" "base") -}}
+
+sourceDir = {{ .chezmoi.workingTree | quote }}
+
+[git]
+    autoCommit = false
+    autoPush = false
+
+[data]
+    profile = {{ $profile | quote }}

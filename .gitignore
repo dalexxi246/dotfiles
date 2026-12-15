@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Backups and temporary files
+*.bak
+*~
+*.swp
+*.swo
+settings-bkp-*.luau
+
+# Heavy or potentially sensitive archives
+android-studio/settings.zip
